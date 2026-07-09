@@ -7,7 +7,7 @@ ContactHub is a PHP + MySQL web application made up of two parts:
 
 The frontend is built with **Bootstrap 5**, **Bootstrap Icons** / **Font Awesome**, and vanilla **JavaScript (AJAX + Fetch)**. The backend is plain **PHP** using **PDO** for MySQL access — there is no framework.
 
-![Admin sign-in screen](docs/images/dashboard-preview.png)
+![Admin sign-in screen](https://github.com/ALI-RAZA816/PHP_Contact_App/blob/dd542affc6fa32375f0c72fe08c6beda3515a2c5/contactApp/Capture.PNG)
 
 ---
 
@@ -209,20 +209,6 @@ All endpoints live in `Admin/script/` and return JSON, consumed by `js/app.js` o
 | `insert-data.php`     | POST | Insert a new contact-form submission |
 
 All queries use PDO prepared statements with bound parameters.
-
----
-
-## Screenshots
-
-Screenshots referenced in this document live under `docs/images/`.
-
-- `docs/images/dashboard-preview.png` — Admin sign-in screen
-
-To add more, drop additional images into `docs/images/` and reference them the same way:
-
-```markdown
-![Description](docs/images/your-image.png)
-```
 
 ---
 
